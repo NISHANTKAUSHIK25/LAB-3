@@ -1,4 +1,4 @@
-/* ===== Theme variables (consistent color theme) ===== */
+
 :root {
   --blue: #1e4aa8;
   --blue-dark: #163a87;
@@ -10,7 +10,7 @@
   --space: clamp(1rem, 4vw, 3rem);
 }
 
-/* ===== Reset ===== */
+
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 
@@ -23,7 +23,7 @@ body {
 
 a { text-decoration: none; }
 
-/* ===== Header / Navbar (Flexbox) ===== */
+
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -41,7 +41,7 @@ a { text-decoration: none; }
 .nav-links a { color: #fff; font-size: 0.9rem; transition: color 0.3s; }
 .nav-links a:hover { color: var(--coral); }
 
-/* ===== Hero (Flexbox: text left, image right) ===== */
+
 .hero {
   display: flex;
   justify-content: space-between;
@@ -55,7 +55,7 @@ a { text-decoration: none; }
   font-size: clamp(2rem, 6vw, 3.5rem);
   line-height: 1.2;
   margin-bottom: 1rem;
-  animation: colorShift 4s ease-in-out infinite;  /* color-changing effect */
+  animation: colorShift 4s ease-in-out infinite;  
 }
 @keyframes colorShift {
   0%, 100% { color: var(--coral); }
@@ -76,7 +76,7 @@ a { text-decoration: none; }
 }
 @keyframes fadeIn { from { opacity: 0; transform: scale(0.92); } to { opacity: 1; transform: scale(1); } }
 
-/* ===== Buttons ===== */
+
 .btn {
   display: inline-block;
   padding: 0.7rem 1.4rem;
@@ -92,12 +92,11 @@ a { text-decoration: none; }
 .btn:hover { transform: translateY(-3px); box-shadow: 0 0.4rem 0.9rem rgba(0, 0, 0, 0.2); }
 .btn-primary:hover { background: var(--blue-dark); }
 
-/* ===== Generic sections ===== */
 .section { padding: 2rem var(--space); }
 .section-title { font-size: 1.5rem; margin-bottom: 1rem; }
 .about-text { max-width: 60rem; margin-bottom: 0.75rem; font-size: 0.95rem; }
 
-/* ===== Skills (CSS Grid) ===== */
+
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -114,7 +113,7 @@ a { text-decoration: none; }
 .skill-card p { font-size: 0.8rem; opacity: 0.85; }
 .skill-card:hover { transform: translateY(-5px); background: var(--coral); }
 
-/* ===== Projects (CSS Grid) ===== */
+
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
@@ -140,7 +139,7 @@ a { text-decoration: none; }
   border-radius: 1rem;
 }
 
-/* ===== Contact form (Flexbox column) ===== */
+
 .contact-form {
   display: flex;
   flex-direction: column;
@@ -164,7 +163,6 @@ a { text-decoration: none; }
 .contact-form textarea:focus { outline: none; box-shadow: 0 0 0 3px rgba(30, 74, 168, 0.25); }
 .contact-form .btn { margin-top: 0.5rem; }
 
-/* ===== Footer ===== */
 .footer {
   display: flex;
   justify-content: space-between;
@@ -179,13 +177,11 @@ a { text-decoration: none; }
 }
 .back-top { color: #fff; transition: color 0.3s; }
 .back-top:hover { color: var(--coral); }
-
-/* ===== Responsive: Tablet ===== */
 @media (max-width: 900px) {
   .skills-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
-/* ===== Responsive: Mobile (text above image, single column) ===== */
+
 @media (max-width: 600px) {
   .hero { flex-direction: column; text-align: center; }
   .skills-grid { grid-template-columns: 1fr; }
@@ -193,7 +189,7 @@ a { text-decoration: none; }
   .footer { justify-content: center; text-align: center; }
 }
 
-/* Respect users who prefer less motion */
+
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }
